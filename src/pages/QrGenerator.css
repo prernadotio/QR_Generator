@@ -1,0 +1,105 @@
+.qr-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: "Inter", sans-serif;
+  padding: 20px;
+
+}
+
+.qr-card {
+  background: #ffffff;
+  padding: 40px;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+
+}
+
+.qr-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  margin-top: -8px;
+  color: #111827;
+}
+
+.qr-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.qr-input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  font-size: 14px;
+}
+
+.qr-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.qr-generate-btn {
+  padding: 12px 20px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.qr-generate-btn:hover {
+  background: #4f46e5;
+}
+
+/* ===== Download Preview Card ===== */
+
+.download-preview {
+  margin-top: 30px;
+  padding: 40px;
+  background: #f3f4f6;
+  border-radius: 28px;
+  display: inline-block;
+}
+
+.inner-white-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+.qr-url-preview {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #6b7280;
+  word-break: break-all;
+}
+
+.qr-actions {
+  margin-top: 25px;
+}
+
+.qr-download-btn {
+  padding: 12px 24px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.qr-download-btn:hover {
+  background: #1f2937;
+}
